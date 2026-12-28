@@ -5,7 +5,7 @@ title = 'Hugo Commands'
 tags = ['tech', 'coding']
 +++
 
-I designed my blog using Hugo, and I use Hugo commands frequently to keep it updated. I've compiled a list of the Hugo commands I use most often and published it here in the Notes section for my own reference and record-keeping
+I designed my blog using Hugo, and I use its commands frequently to keep the blog updated. I've compiled a list of the commands I use most often and published it here in the Notes section for my own reference and record-keeping. 
 
 {{< codeblock lang="hugo" >}}
 hugo new blog/post-title.md  // to publish a new blog post

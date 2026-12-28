@@ -15,7 +15,7 @@
       <guid>http://localhost:1313/notes/2026-08-05-future-blog-posts/</guid>
       <description>&lt;p&gt;I will use this note space to document all the potential topics on which I want to write detailed blog posts.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Tech Design of Travelogue&lt;/li&gt;
+&lt;li&gt;&lt;input checked=&#34;&#34; disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Tech Design of Travelogue&lt;/li&gt;
 &lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Debunking the numbers posted by Indian Matrix on post-2014 infra development in India. &lt;a href=&#34;https://docs.google.com/document/d/1FUdYfBJLJEO1BJrxjUr4ioxM3oE5qAY8ApXzd9bTS7A/edit?tab=t.0&#34;&gt;Indian Matrix numbers&lt;/a&gt; , &lt;a href=&#34;https://x.com/indianmatrix/status/2084637912864268676&#34;&gt;Indian Matrix tweet&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
@@ -24,7 +24,7 @@
       <link>http://localhost:1313/notes/2026-08-02-hugo-commands/</link>
       <pubDate>Sun, 02 Aug 2026 18:20:01 +0530</pubDate>
       <guid>http://localhost:1313/notes/2026-08-02-hugo-commands/</guid>
-      <description>&lt;p&gt;I designed my blog using Hugo, and I use Hugo commands frequently to keep it updated. I&amp;rsquo;ve compiled a list of the Hugo commands I use most often and published it here in the Notes section for my own reference and record-keeping&lt;/p&gt;
+      <description>&lt;p&gt;I designed my blog using Hugo, and I use its commands frequently to keep the blog updated. I&amp;rsquo;ve compiled a list of the commands I use most often and published it here in the Notes section for my own reference and record-keeping.&lt;/p&gt;
 &lt;div class=&#34;custom-codeblock&#34;&gt;
   &lt;div class=&#34;code-header&#34;&gt;
     &lt;span&gt;hugo&lt;/span&gt;
@@ -67,7 +67,7 @@ git status   //to check what&#39;s changed
 &lt;/blockquote&gt;
 -V R Ferose, &lt;i&gt;&amp;lsquo;Shelf Aware&amp;rsquo;&lt;/i&gt;&lt;/p&gt;
 &lt;p&gt;I have been reading V.R. Ferose&amp;rsquo;s book titled &amp;lsquo;Shelf Aware&amp;rsquo; for quite a few days now. Ferose is a bibliophile, and his book is a collection of essays on his love for books. I am astounded by the sheer number of bookstores Mr Ferose has visited. He mentions a lot of those in the book.
-Taking a leaf out of his book, I want to chronicle a list of all the bookstores I have been to or plan to visit in the future. I wish to record this so that someday I can look back at this and stroll down memory lane.&lt;/p&gt;</description>
+Taking my cue from him, I want to chronicle a list of all the bookstores I have been to or plan to visit in the future. I am recording it here so that someday I can look back at this and stroll down memory lane.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Epictetus - On Progress</title>

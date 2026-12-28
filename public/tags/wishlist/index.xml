@@ -15,7 +15,7 @@
       <guid>http://localhost:1313/notes/2026-08-05-future-blog-posts/</guid>
       <description>&lt;p&gt;I will use this note space to document all the potential topics on which I want to write detailed blog posts.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Tech Design of Travelogue&lt;/li&gt;
+&lt;li&gt;&lt;input checked=&#34;&#34; disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Tech Design of Travelogue&lt;/li&gt;
 &lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Debunking the numbers posted by Indian Matrix on post-2014 infra development in India. &lt;a href=&#34;https://docs.google.com/document/d/1FUdYfBJLJEO1BJrxjUr4ioxM3oE5qAY8ApXzd9bTS7A/edit?tab=t.0&#34;&gt;Indian Matrix numbers&lt;/a&gt; , &lt;a href=&#34;https://x.com/indianmatrix/status/2084637912864268676&#34;&gt;Indian Matrix tweet&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
