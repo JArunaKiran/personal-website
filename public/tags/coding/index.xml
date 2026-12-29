@@ -29,7 +29,7 @@ To be clear, I didn&amp;rsquo;t write the code myself. AI generated the code, an
       <link>http://localhost:1313/notes/2026-08-02-hugo-commands/</link>
       <pubDate>Sun, 02 Aug 2026 18:20:01 +0530</pubDate>
       <guid>http://localhost:1313/notes/2026-08-02-hugo-commands/</guid>
-      <description>&lt;p&gt;I designed my blog using Hugo, and I use Hugo commands frequently to keep it updated. I&amp;rsquo;ve compiled a list of the Hugo commands I use most often and published it here in the Notes section for my own reference and record-keeping&lt;/p&gt;
+      <description>&lt;p&gt;I designed my blog using Hugo, and I use its commands frequently to keep the blog updated. I&amp;rsquo;ve compiled a list of the commands I use most often and published it here in the Notes section for my own reference and record-keeping.&lt;/p&gt;
 &lt;div class=&#34;custom-codeblock&#34;&gt;
   &lt;div class=&#34;code-header&#34;&gt;
     &lt;span&gt;hugo&lt;/span&gt;
